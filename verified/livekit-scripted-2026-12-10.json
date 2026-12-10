@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-10T07:29:06+00:00",
+  "model": "scripted",
+  "marker": "lkmind-1705730d",
+  "expected_color": "magenta",
+  "steps": [
+    {
+      "agent": "writer",
+      "context_loaded": false,
+      "context_reached_model": false,
+      "calls": [
+        {
+          "tool": "remember_fact",
+          "args": {
+            "title": "LiveKit MIND check lkmind-1705730d",
+            "fact": "Test memory written by a LiveKit Agents voice agent through MIND's REST API. Marker lkmind-1705730d. The favorite color for marker lkmind-1705730d is magenta."
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "remember_fact",
+          "chars": 58,
+          "is_error": false
+        }
+      ],
+      "final": "Saved. I'll remember that."
+    },
+    {
+      "agent": "reader attempt 1",
+      "context_loaded": true,
+      "context_reached_model": true,
+      "calls": [
+        {
+          "tool": "recall",
+          "args": {
+            "question": "favorite color for marker lkmind-1705730d"
+          }
+        }
+      ],
+      "results": [
+        {
+          "tool": "recall",
+          "chars": 3244,
+          "is_error": false
+        }
+      ],
+      "final": "The favorite color for marker lkmind-1705730d is magenta."
+    }
+  ],
+  "cleanup": "deleted, search confirms gone",
+  "result": {
+    "pass": true,
+    "reason": "reader recalled the right color from MIND"
+  }
+}

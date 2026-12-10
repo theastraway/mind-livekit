@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mind-livekit"
+version = "0.1.0"
+description = "Persistent MIND memory for LiveKit Agents: remember/recall tools and session-start context."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "livekit-agents[mcp]>=1.9,<2",
+    "httpx2>=2.12,<3",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://m-i-n-d.ai"
+Source = "https://github.com/theastraway/mind-livekit"
+
+[tool.setuptools]
+packages = ["mind_livekit", "mind_check"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
