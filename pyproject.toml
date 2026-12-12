@@ -22,7 +22,7 @@ Homepage = "https://m-i-n-d.ai"
 Source = "https://github.com/theastraway/mind-livekit"
 
 [tool.setuptools]
-packages = ["mind_livekit", "mind_check"]
+packages = ["mind_livekit"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
